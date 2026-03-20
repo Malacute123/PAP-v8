@@ -1,0 +1,13 @@
+============================================================
+RELATÓRIO DE TRANSMISSÃO
+============================================================
+
+Data/Hora: 2026-03-20 09:22:02
+Cliente: 10.5.50.55:58208
+
+Ficheiro: Captura de ecrã 2026-01-28 105158.png
+Tamanho: 27.11 KB
+Pacotes: 4
+Hash SHA-256: b53d94bb91134773e8ed75bdb37cf46a55302f1c28d539c6f240d282a9c0ffa1
+Pacotes corrompidos: 0
+Status: SUCESSO

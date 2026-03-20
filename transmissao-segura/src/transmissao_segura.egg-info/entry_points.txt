@@ -1,0 +1,3 @@
+[console_scripts]
+ts-cliente = transmissao_segura.gui.cliente_gui:main
+ts-servidor = transmissao_segura.gui.servidor_gui:main

@@ -1,0 +1,13 @@
+============================================================
+RELATÓRIO DE TRANSMISSÃO
+============================================================
+
+Data/Hora: 2026-03-02 15:16:23
+Cliente: 10.5.50.48:53215
+
+Ficheiro: Oryctolagus_cuniculus_Tasmania_2.jpg
+Tamanho: 31.53 KB
+Pacotes: 4
+Hash SHA-256: d95c56c420d057b7806711e6f01e8bfd612f860a2d2b0c23d4e7876a08c2e48c
+Pacotes corrompidos: 0
+Status: SUCESSO

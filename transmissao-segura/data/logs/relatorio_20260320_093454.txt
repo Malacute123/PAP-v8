@@ -1,0 +1,13 @@
+============================================================
+RELATÓRIO DE TRANSMISSÃO
+============================================================
+
+Data/Hora: 2026-03-20 09:34:54
+Cliente: 127.0.0.1:58268
+
+Ficheiro: Captura de ecrã 2026-02-23 151603.png
+Tamanho: 185.84 KB
+Pacotes: 24
+Hash SHA-256: 7994ff794633485a893ba5be1268f6949eaf4c271815e8f93d3e3508e4e73b2c
+Pacotes corrompidos: 0
+Status: SUCESSO
